@@ -14,23 +14,42 @@ Scenario.scenario("Test phase").exec(
 
 **Here is the list of operations:**
 
+```
 put() : Ehcache.put(key , value)
+```
 
+```
 get()
+```
 
+```
 remove()
+```
 
+```
 putAll()
+```
 
+```
 getAll()
+```
 
+```
 removeAll()
+```
 
+```
 putIfAbsent()
+```
 
+```
 replace()
+```
 
+```
 replaceForKeyAndValue()
+```
 
+```
 removeForKeyAndValue()
-
+```
