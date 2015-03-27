@@ -1,3 +1,3 @@
 Welcome to the Rainfall-ehcache wiki!
 
-Scenario operations
+[Scenario operations reference](Scenario-operations-reference)
