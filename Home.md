@@ -1,3 +1,3 @@
 Welcome to the Rainfall-ehcache wiki!
 
-Scenario definition reference
+Scenario operations
